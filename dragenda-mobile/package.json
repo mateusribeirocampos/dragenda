@@ -2,6 +2,9 @@
   "name": "dragenda-mobile",
   "version": "1.0.0",
   "main": "expo/AppEntry.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,6 +12,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "tar": "file:../packages/tar-compat",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@react-native-picker/picker": "2.11.1",
     "@react-navigation/bottom-tabs": "^7.0.6",
@@ -51,9 +55,10 @@
     "metro-symbolicate": "0.83.8",
     "metro-transform-plugins": "0.83.8",
     "metro-transform-worker": "0.83.8",
-    "glob@^13.0.0": "14.0.2",
-    "minimatch@^9.0.0": "11.0.1",
-    "minimatch@^10.2.2": "11.0.1",
+    "tar": "$tar",
+    "glob@^13.0.0": "14.0.7",
+    "minimatch@^9.0.0": "11.0.10",
+    "minimatch@^10.2.2": "11.0.10",
     "react-native": "$react-native"
   },
   "private": true,

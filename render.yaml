@@ -3,9 +3,15 @@ services:
     name: dragenda-api
     runtime: node
     rootDir: dragenda-api
-    buildCommand: npm install
+    buildCommand: npm ci
     startCommand: node src/index.js
+    buildFilter:
+      paths:
+        - dragenda-api/**
+        - packages/tar-compat/**
     envVars:
+      - key: NODE_VERSION
+        value: "22"
       - key: EXPO_PUBLIC_PORT
         value: 10000
       - key: JWT_SECRET
@@ -28,6 +34,8 @@ services:
     buildCommand: npm install && npm run build
     startCommand: npm run preview
     envVars:
+      - key: NODE_VERSION
+        value: "22"
       - key: VITE_API_URL
         value: https://dragenda-api.onrender.com
     healthCheckPath: /

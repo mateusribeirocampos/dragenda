@@ -6,7 +6,7 @@
   "type": "module",
   "main": "index.js",
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "scripts": {
     "test": "node --test",
@@ -16,10 +16,11 @@
   "license": "ISC",
   "description": "",
   "overrides": {
-    "tar": ">=7.5.9",
+    "tar": "$tar",
     "@tootallnate/once": "^2.0.1"
   },
   "dependencies": {
+    "tar": "file:../packages/tar-compat",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
@@ -30,5 +31,9 @@
   },
   "devDependencies": {
     "supertest": "^7.2.2"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true,
+    "sqlite3@5.1.7": true
   }
 }
