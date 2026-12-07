@@ -5,7 +5,7 @@ Digital healthcare revolutionizes the way we deliver and experience healthcare w
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/mateusribeirocampos/dragenda)
 [![React](https://img.shields.io/badge/React-19.1.0-blue)](https://react.dev/)
 [![React Native](https://img.shields.io/badge/React%20Native-0.81.5-blue)](https://reactnative.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-18.17.1-green)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-green)](https://nodejs.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-5.1.7-blue)](https://www.sqlite.org/)
 [![Expo SDK](https://img.shields.io/badge/Expo%20SDK-54.0.0-lightgrey)](https://expo.dev/)
 
@@ -182,7 +182,7 @@ classDef cyan fill:#326363,stroke:#326363,stroke-width:4px;
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22+ (required by the patched archive dependencies)
 - npm 9+
 - Expo CLI (for mobile)
 - SQLite Studio 3.4+

@@ -1,0 +1,14 @@
+{
+  "name": "@dragenda/tar-compat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node stream extraction compatibility for tar 8 consumers",
+  "main": "index.cjs",
+  "files": ["index.cjs", "README.md"],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "tar-modern": "npm:tar@^8.1.0"
+  }
+}
