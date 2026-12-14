@@ -6,7 +6,7 @@ Digital healthcare revolutionizes the way we deliver and experience healthcare w
 [![React](https://img.shields.io/badge/React-19.1.0-blue)](https://react.dev/)
 [![React Native](https://img.shields.io/badge/React%20Native-0.81.5-blue)](https://reactnative.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-green)](https://nodejs.org/)
-[![SQLite](https://img.shields.io/badge/SQLite-5.1.7-blue)](https://www.sqlite.org/)
+[![sqlite3](https://img.shields.io/badge/sqlite3-6.0.1-blue)](https://www.sqlite.org/)
 [![Expo SDK](https://img.shields.io/badge/Expo%20SDK-54.0.0-lightgrey)](https://expo.dev/)
 
 ## Project Structure
@@ -141,8 +141,8 @@ flowchart TD
 | Component        | Technology       | Key Dependencies                        |
 |------------------|------------------|-----------------------------------------|
 | API Server       | Node.js/Express  | bcrypt, jsonwebtoken, sqlite3, cors    |
-| Database         | SQLite 5.1.7     | express-rate-limit, dotenv             |
-| Authentication   | JWT 9.0.2        | bcrypt 5.1.1                           |
+| Database         | SQLite (sqlite3 6) | express-rate-limit, dotenv             |
+| Authentication   | JWT 9.0.2        | bcrypt 6.0.0                           |
 
 ## App Flow
 
